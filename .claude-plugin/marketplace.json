@@ -1,0 +1,14 @@
+{
+  "name": "forgetly",
+  "owner": {
+    "name": "xelA31B"
+  },
+  "description": "Single-plugin marketplace by xelA31B: Find what AI services keep about you or your company and switch it off: verified, service-by-service steps to turn off model training, memory and long retention in ChatGPT, Gemini, Claude, Copilot, Meta AI, LinkedIn, Grok, Perplexity and more. Ready-to-send GDPR and CCPA access, deletion, correction and objection requests with deadlines and a tracker, plus a scheduled watch on privacy-policy changes. No account access needed.",
+  "plugins": [
+    {
+      "name": "forgetly",
+      "source": "./",
+      "description": "Find what AI services keep about you or your company and switch it off: verified, service-by-service steps to turn off model training, memory and long retention in ChatGPT, Gemini, Claude, Copilot, Meta AI, LinkedIn, Grok, Perplexity and more. Ready-to-send GDPR and CCPA access, deletion, correction and objection requests with deadlines and a tracker, plus a scheduled watch on privacy-policy changes. No account access needed."
+    }
+  ]
+}

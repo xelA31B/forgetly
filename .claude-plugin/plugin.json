@@ -1,0 +1,29 @@
+{
+  "name": "forgetly",
+  "displayName": "Forgetly",
+  "version": "0.1.0",
+  "description": "Find what AI services keep about you or your company and switch it off: verified, service-by-service steps to turn off model training, memory and long retention in ChatGPT, Gemini, Claude, Copilot, Meta AI, LinkedIn, Grok, Perplexity and more. Ready-to-send GDPR and CCPA access, deletion, correction and objection requests with deadlines and a tracker, plus a scheduled watch on privacy-policy changes. No account access needed.",
+  "author": {
+    "name": "xelA31B"
+  },
+  "homepage": "https://github.com/xelA31B/forgetly",
+  "repository": "https://github.com/xelA31B/forgetly",
+  "documentationUrl": "https://github.com/xelA31B/forgetly#readme",
+  "supportUrl": "https://github.com/xelA31B/forgetly/issues",
+  "privacyPolicyUrl": "https://github.com/xelA31B/forgetly/blob/main/PRIVACY.md",
+  "termsOfServiceUrl": "https://github.com/xelA31B/forgetly/blob/main/TERMS.md",
+  "license": "MIT",
+  "keywords": [
+    "privacy",
+    "gdpr",
+    "ccpa",
+    "ai-training-opt-out",
+    "right-to-be-forgotten",
+    "data-deletion",
+    "chatgpt",
+    "gemini",
+    "meta-ai",
+    "data-protection"
+  ],
+  "icon": ".claude-plugin/icon.png"
+}
