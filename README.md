@@ -2,16 +2,9 @@
 
 Your chats, posts and profile may be training AI models by default. Forgetly checks what each AI service keeps about you or your company, gives exact verified steps to switch it off, and drafts the legal requests when a toggle is not enough.
 
-## Install
+## Get it
 
-**Claude app (web, desktop):** Plugins → add a marketplace from a GitHub repository → `xelA31B/forgetly` → install **Forgetly**. Once approved in the Claude directory, search for **Forgetly** in Plugins.
-
-**Claude Code (VS Code or terminal):**
-
-```
-/plugin marketplace add xelA31B/forgetly
-/plugin install forgetly@forgetly
-```
+In Claude (web, desktop or Claude Code), open **Plugins**, search the directory for **Forgetly** and add it.
 
 ## Commands
 

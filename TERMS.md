@@ -8,4 +8,4 @@ _Last updated: 13 November 2026_
 4. Third-party content remains subject to each source's terms.
 5. The plugin is provided "as is", without warranty of any kind.
 
-Support: https://github.com/xelA31B/forgetly/issues
+Support: use the Issues tab of this plugin's GitHub repository.

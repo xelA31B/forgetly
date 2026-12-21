@@ -10,4 +10,4 @@ This plugin is a set of instructions (skills) that runs inside Claude. It has no
 - **Your details stay with you.** Names or emails you add to a draft request are used only in your Claude conversation.
 - **No tracking, cookies or analytics.**
 
-Questions: https://github.com/xelA31B/forgetly/issues
+Questions: use the Issues tab of this plugin's GitHub repository.
